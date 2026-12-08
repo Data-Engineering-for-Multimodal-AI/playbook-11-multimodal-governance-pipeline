@@ -525,5 +525,7 @@ This is a teaching prototype, not a medical device. Real deployments need a priv
 
 ---
 
-[The book](https://oreil.ly/data-engineering-multimodal) · [All playbooks](https://github.com/Data-Engineering-for-Multimodal-AI#playbooks) · Previous: [Playbook 10](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-10-multimodal-inference-service) · Next: [Playbook 12](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-12-multimodal-streamkit-ops-pipeline)
+Part of [The Playbooks](https://github.com/Data-Engineering-for-Multimodal-AI/playbooks), the companion code for the book. If this playbook helped you, star that repo so other readers can find it.
+
+[The book](https://oreil.ly/data-engineering-multimodal) · [All playbooks](https://github.com/Data-Engineering-for-Multimodal-AI/playbooks#playbooks) · Previous: [Playbook 10](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-10-multimodal-inference-service) · Next: [Playbook 12](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-12-multimodal-streamkit-ops-pipeline)
 <!-- Substack post for this playbook: add link here -->
